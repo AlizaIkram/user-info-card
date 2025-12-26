@@ -9,7 +9,7 @@ function App() {
     bio: "Frontend developer | React enthusiast | Learning new technologies every day",
     phone: +923367628652,
     email: "aliza@example.com",
-    avatar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE50XUNVmCwLBsiboW_ezv-O6FK2KRmh38SQ&s", // replace later with a graphical female avatar
+    avatar: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRE50XUNVmCwLBsiboW_ezv-O6FK2KRmh38SQ&s",
     github: "https://github.com/alizaikram",
     linkedin: "https://linkedin.com/in/alizaikram",
   };
